@@ -23,7 +23,7 @@ Contact: a [dot] mukherjee [At] u [dot] nus [dot] edu, mukherjeea [dot] acads [A
 
 Office: A02, COM3-02-18 NUS
 
-<!-- [CV](https://drive.google.com/file/d/1TLADjIfPDn9XLYr5ohaB9a7FPT5qJSVf/view?usp=sharing) -->
+**CV:** [View PDF](/files/cv.pdf) | <a href="/files/cv.pdf" download="cv.pdf">Download PDF</a>
 
 <!-- Talks
 =======
